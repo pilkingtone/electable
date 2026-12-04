@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T17:16:22Z",
+  "generated_at": "2026-12-04T09:39:32Z",
   "overrides": {
     "polls": {
       "systematic_error_sd": {
@@ -10,8 +10,8 @@
     },
     "national": {
       "shared_error_sd": 3.05,
-      "generic_ballot_error_sd": 3.35,
-      "generic_ballot_bias": 2.2
+      "generic_ballot_error_sd": 3.37,
+      "generic_ballot_bias": 2.19
     },
     "prior": {
       "lean_weight": {

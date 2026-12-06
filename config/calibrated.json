@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-06T11:49:08Z",
+  "generated_at": "2026-12-06T20:27:26Z",
   "overrides": {
     "polls": {
       "systematic_error_sd": {
-        "senate": 6.54,
+        "senate": 6.55,
         "governor": 6.06,
         "house": 7.74
       }

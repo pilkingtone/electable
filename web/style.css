@@ -122,6 +122,10 @@ td.num, th.num { text-align: right; }
 .method a { color: var(--dem); }
 .warn-list { color: var(--ink-2); font-size: 0.82rem; }
 .footer { color: var(--muted); font-size: 0.82rem; padding-bottom: 32px; }
+.sister { margin-left: 8px; padding-left: 8px; border-left: 1px solid var(--border); color: var(--muted); text-decoration: none; white-space: nowrap; }
+.sister:hover { color: var(--ink); text-decoration: underline; }
+.sister-line { margin: 8px 0 0; }
+.sister-line a { color: inherit; }
 
 @media (max-width: 600px) {
   .meta { text-align: left; }

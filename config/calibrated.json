@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-29T07:00:10Z",
+  "generated_at": "2026-12-29T17:13:10Z",
   "overrides": {
     "polls": {
       "systematic_error_sd": {
-        "senate": 6.54,
+        "senate": 6.55,
         "governor": 6.06,
         "house": 7.74
       }
     },
     "national": {
-      "shared_error_sd": 3.06,
+      "shared_error_sd": 3.05,
       "generic_ballot_error_sd": 3.37,
       "generic_ballot_bias": 2.19
     },
